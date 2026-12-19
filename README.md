@@ -1,5 +1,9 @@
 # Wazuh 5.0.0 Home Lab: OVA Deployment & Windows Endpoint Log Monitoring
 
+![Wazuh OVA Console](Screenshot%202026-12-19%20130142.png)
+![Wazuh SSH Session](Screenshot%202026-12-19%20130124.png)
+![PowerShell Agent Install](Screenshot%202026-12-19%20130029.png)
+![Wazuh Dashboard Agents Summary](Screenshot%202026-12-19%20130105.png)
 This repository documents the end-to-end deployment of **Wazuh 5.0.0** using the official all-in-one Virtual Machine (OVA), remote SSH administration, enrollment of a **Windows 10 Enterprise LTSC 2021** endpoint via **Wazuh Agent 5.0.0**, and verification of active log monitoring in the Wazuh Dashboard.
 
 ---
